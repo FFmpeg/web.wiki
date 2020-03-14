@@ -1,1 +1,1 @@
-欢迎来到网络！https://github.com/FFmpeg/web.wiki.git
+wiki:https://trac.ffmpeg.org/wiki
